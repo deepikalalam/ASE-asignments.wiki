@@ -13,3 +13,10 @@ home page:
 
 screenshots:
 index page:
+[[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab2/documentation/indexsrn.png]]
+login page:
+[[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab2/documentation/log.png]]
+register Page:
+[[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab2/documentation/reg.png]]
+home page:
+[[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab2/documentation/dir.png]]
