@@ -9,7 +9,7 @@ Primary login screen will be as shown below.
 
 Afetr user logs in and clicks on clickme button, the page will be redirected to mashup screen.
 
-I’ve used Clarify API, and Face++ APi for mashup.
+I’ve used Clarifai API, and Face++ APi for mashup.
 [[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab3/documentation/k1.png]]
 
 so, when we give an URL, and click on get tags, we get all the elements identified in the image and also some information related to the image using both the API's.
