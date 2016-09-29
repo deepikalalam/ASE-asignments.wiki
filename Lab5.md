@@ -26,3 +26,12 @@ android:
 
 [[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab5/documentation/regphn.png]]
 
+[[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab5/documentation/1homephn.png]]
+
+[[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab5/documentation/2homephn.png]]
+
+[[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab5/documentation/3homephn.png]]
+
+[[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab5/documentation/4homephn.png]]
+
+[[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab5/documentation/5homephn.png]]
