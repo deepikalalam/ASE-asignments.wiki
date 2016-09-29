@@ -41,7 +41,7 @@ All these steps in android emulator:
 
 [[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab5/documentation/5homephn.png]]
 
-references: https://github.com/avin9999/ASE-Fall-16/tree/master/Lab%20Assignment%203
+references: https://github.com/avin999/ASE-Fall-16/tree/master/Lab%20Assignment%203
 
 TEST CASES:
 [[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab5/documentation/test.png]]
