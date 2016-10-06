@@ -12,3 +12,5 @@ or when you click on choose from gallery, you will be directed to the gallery in
 
 when you are done uploading your picture, if you click on Locate Me!! button, you will be directed to maps page, where you will be pointed to your location.
 ![](https://github.com/deepikalalam/ASE-asignments/blob/master/Lab6/documentation/4.jpeg)
+
+![](https://github.com/deepikalalam/ASE-asignments/blob/master/Lab6/documentation/f.png)
