@@ -1,9 +1,9 @@
-wiki of lab6
+``wiki of lab6
 
 Created a page with Basic details of the user like Name, Email, Username, Address.
 
 So, when you fill all the details and click on the camera symbol (its a image button), you will see a pop up having below options.
-
+![](https://github.com/deepikalalam/ASE-asignments/blob/master/Lab6/documentation/2.jpeg)
 [[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab6/documentation/2.jpeg]]
 
 [[https://github.com/deepikalalam/ASE-asignments/blob/master/Lab6/documentation/2222.jpeg]]
