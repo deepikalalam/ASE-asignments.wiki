@@ -22,7 +22,7 @@ Failure Test Case for Area:
 ![](https://github.com/deepikalalam/ASE-asignments/blob/master/Lab8/documentation/JUnitAreatestfail.png)
 
 Success Test Case for Circumference:
-![](https://github.com/deepikalalam/ASE-asignments/blob/master/Lab8/documentation/JUnitAreatestfail.png)
+![](https://github.com/deepikalalam/ASE-asignments/blob/master/Lab8/documentation/JUnitCirpass.png)
 
 Failure Test Case for Circumference:
 ![](https://github.com/deepikalalam/ASE-asignments/blob/master/Lab8/documentation/Ufail.png)
