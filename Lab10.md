@@ -17,4 +17,9 @@ To update the record:
 The screenshot of the records in database (mlab):
 ![](https://github.com/deepikalalam/ASE-asignments/blob/master/Lab10/documentation/m1.png)
 Deployed this to Amazon Web Services. Below is the Screenshot:
+
+ Environment ID: e-tbfvmxqagw, URL: lab10.qa8g6ppt7z.us-west-2.elasticbeanstalk.com
+
+
 ![](https://github.com/deepikalalam/ASE-asignments/blob/master/Lab10/documentation/aws.png)
+
